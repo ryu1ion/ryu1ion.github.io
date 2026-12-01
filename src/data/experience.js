@@ -1,27 +1,7 @@
 import xiangcaiLogo from '../assets/logos/xiangcai.jpg';
-import cdsnLogo from '../assets/logos/cdsn.png';
 
 // Keep experiences in reverse chronological order.
 export const experiences = [
-  {
-    type: 'Research',
-    organization: {
-      name: 'CDSN Lab, KAIST',
-      link: 'https://cds.kaist.ac.kr/',
-      logo: cdsnLogo,
-    },
-    period: '2025.09 - Present',
-    role: 'Research Intern · Advisor: Prof. Dongman Lee',
-    location: 'Republic of Korea',
-    projects: [
-      {
-        name: 'Multimodal large language models: reasoning and inference efficiency',
-      },
-      {
-        name: 'Multi-agent collaboration, test-time training, and memory-augmented models',
-      },
-    ],
-  },
   {
     type: 'Work',
     organization: {
