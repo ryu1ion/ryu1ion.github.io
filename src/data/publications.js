@@ -43,7 +43,7 @@ export const publications = [
       { name: 'Xiaobin Hu', role: 'corresponding' },
       { name: 'Dongman Lee', link: 'https://cds.kaist.ac.kr/people/dongmanlee/', role: 'corresponding' },
     ],
-    venues: [{ name: 'EMNLP 2026 Oral', type: 'conference' }],
+    venues: [{ name: 'EMNLP 2026', type: 'conference' }],
     image: baconImage,
     imageAlt: 'BACON framework: boundary evidence, intra-layer support, and inter-layer support for KV cache compression.',
     links: {
