@@ -5,30 +5,6 @@ import deltaImage from '../assets/paper_image/delta-forcing.png';
 
 export const publications = [
   {
-    id: 'reaccess',
-    title: 'ReAccess: Look Once, Stay Focused with Efficient Test Time Memory',
-    abstract: (
-      'A lightweight memory framework that preserves question-relevant visual evidence during ' +
-      'a single prefill and progressively retrieves it to guide frozen vision-language models ' +
-      'for efficient, fine-grained visual understanding.'
-    ),
-    authors: [
-      { name: 'Tianhao Chen', link: 'https://ryu1ion.github.io/' },
-      { name: 'Yilong Fan' },
-      { name: 'Yuheng Wu' },
-      { name: 'Xiaobin Hu', role: 'corresponding' },
-      { name: 'Dongman Lee', link: 'https://cds.kaist.ac.kr/people/dongmanlee/', role: 'corresponding' },
-    ],
-    venues: [{ name: 'Under Review', type: 'submission' }],
-    image: reaccessImage,
-    imageAlt: 'ReAccess framework: question-conditioned memory construction and progressive evidence retrieval.',
-    links: {
-      arxiv: 'https://arxiv.org/abs/2611.20936',
-      project: 'https://ryu1ion.github.io/reaccess/',
-      code: 'https://github.com/ryu1ion/reaccess',
-    },
-  },
-  {
     id: 'bacon',
     title: 'Last But Not Least: Boundary Attention CalibratiON for Multimodal KV Cache Compression',
     abstract: (
