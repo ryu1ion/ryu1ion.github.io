@@ -1,4 +1,3 @@
-import reaccessImage from '../assets/paper_image/reaccess.png';
 import lacoImage from '../assets/paper_image/laco.png';
 import baconImage from '../assets/paper_image/bacon.png';
 import deltaImage from '../assets/paper_image/delta-forcing.png';

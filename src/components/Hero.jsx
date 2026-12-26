@@ -52,7 +52,7 @@ function Hero() {
               </a>
             ))}
           </div>
-          <div className="small-text">Last Updated Date: 2026/12/01</div>
+          <div className="small-text">Last Updated Date: 2026/12/26</div>
         </div>
       </div>
     </div>
